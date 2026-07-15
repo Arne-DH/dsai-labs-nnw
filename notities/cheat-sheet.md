@@ -74,5 +74,6 @@ sns.boxplot(
 - ∩ = `\intersection` | Example [ A = {1, 2},\ B = {2, 3} \implies A \cup B = {2} ] | AND
 - ∅ = `\concept of nothing`
 - ∪ = `\union` | Example: [ A = {1, 2},\ B = {2, 3} \implies A \cup B = {1, 2, 3} ] | OR
+- \ = Verschil 
 
 
