@@ -119,7 +119,7 @@ sns.boxplot(
 - $o_i$ - Absoulute values
 
 
-- 𝛺 = `\universe`
+- 𝛺 = `\universe` | All possible outcomes *Example, Throw a dice twice* 𝛺 = {(1,1),(1,2),(1,3),(1,4),(1,5),(1,6),(2,1) .....}
 - ∩ = `\intersection` | Example [ A = {1, 2},\ B = {2, 3} \implies A \cup B = {2} ] | AND
 - ∅ = `\concept of nothing`
 - ∪ = `\union` | Example: [ A = {1, 2},\ B = {2, 3} \implies A \cup B = {1, 2, 3} ] | OR
