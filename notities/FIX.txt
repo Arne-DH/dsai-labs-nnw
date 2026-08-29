@@ -1,0 +1,4 @@
+pip install pyzmq==24.0.0
+pip install "ipykernel<7" "jupyter_client<8.7" "pyzmq==24.0.0"
+
+downgrade the bastard
