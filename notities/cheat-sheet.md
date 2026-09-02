@@ -111,6 +111,13 @@ sns.boxplot(
 - 𝛽 - P(type II error in hypoyhesis testing) | Falsenegative
 - ≃ - Approximatly equal to (Used when values are very close but not excactly the same)
 
+- 𝛺 = `\universe`
+- ∩ = `\intersection` | Example [ A = {1, 2},\ B = {2, 3} \implies A \cup B = {2} ] | AND
+- ∅ = `\concept of nothing`
+- ∪ = `\union` | Example: [ A = {1, 2},\ B = {2, 3} \implies A \cup B = {1, 2, 3} ] | OR
+- \ = Verschil 
+
+
 ## H4
 
 - z
@@ -119,10 +126,5 @@ sns.boxplot(
 - $o_i$ - Absoulute values
 
 
-- 𝛺 = `\universe`
-- ∩ = `\intersection` | Example [ A = {1, 2},\ B = {2, 3} \implies A \cup B = {2} ] | AND
-- ∅ = `\concept of nothing`
-- ∪ = `\union` | Example: [ A = {1, 2},\ B = {2, 3} \implies A \cup B = {1, 2, 3} ] | OR
-- \ = Verschil 
 
 
