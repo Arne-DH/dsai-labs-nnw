@@ -197,7 +197,12 @@ For visualizing the relationship between two variables, we will use the followin
 | Quantitative    | Quantitative  | Scatter plot, regression line              |
 
 
+##  H4
 
+Chi kwadraat
 
+## H5
+
+two sample t test for independant/ dependant samples
 
 
